@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reconhecimento Especial — Daniela | Napeia Consultoria e Projetos</title>
+
+  <!-- Official Napeia SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='50%25' x2='100%25' y2='50%25'%3E%3Cstop offset='0%25' stop-color='%2315171a'/%3E%3Cstop offset='55%25' stop-color='%23131d36'/%3E%3Cstop offset='100%25' stop-color='%23152b63'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Cpath d='M21 80V44C21 39 24.5 36.5 29 38.5C33.5 40.5 36.5 45.5 39 51L39 80H21Z' fill='%23ffffff'/%3E%3Cpath d='M21 40.5C21 29.5 28.5 23.5 36.5 24.5C43.5 25.3 48.5 30.8 53.5 39.5L63.5 57V27.5L80 21V62.5C80 73.5 72.5 79.5 64.5 78.5C57.5 77.7 52.5 72.2 47.5 63.5L37.5 45.5C33.5 38.5 27.5 35.5 22.8 38.2C21.8 38.8 21.2 39.6 21 40.5Z' fill='%23ffffff'/%3E%3C/svg%3E">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Great Vibes, Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#060d1f',
+              900: '#081229',
+              850: '#0b1836',
+              800: '#0f2147',
+              700: '#162f63',
+            },
+            gold: {
+              100: '#FBF5DC',
+              200: '#F3E5AB',
+              300: '#E8CF78',
+              400: '#D4AF37',
+              500: '#B89225',
+              600: '#947218',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            script: ['"Great Vibes"', 'cursive'],
+          },
+          animation: {
+            'pulse-gold': 'pulseGold 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'float': 'float 6s ease-in-out infinite',
+          },
+          keyframes: {
+            pulseGold: {
+              '0%, 100%': {
+                boxShadow: '0 0 0 0 rgba(212, 175, 55, 0.55), 0 10px 25px -5px rgba(212, 175, 55, 0.35)',
+                transform: 'scale(1)',
+              },
+              '50%': {
+                boxShadow: '0 0 0 14px rgba(212, 175, 55, 0), 0 15px 30px -5px rgba(212, 175, 55, 0.5)',
+                transform: 'scale(1.025)',
+              },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-5px)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background: radial-gradient(circle at 50% 25%, #0f2147 0%, #091530 52%, #060d1f 100%);
+    }
+
+    .text-gold-metallic {
+      background: linear-gradient(
+        135deg,
+        #BF953F 0%,
+        #FCF6BA 28%,
+        #D4AF37 52%,
+        #FBF5B7 76%,
+        #AA771C 100%
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 200% auto;
+      text-shadow: 0 4px 26px rgba(212, 175, 55, 0.24);
+    }
+
+    .bg-gold-metallic {
+      background: linear-gradient(
+        135deg,
+        #C69C2B 0%,
+        #F3E5AB 45%,
+        #D4AF37 70%,
+        #B38728 100%
+      );
+    }
+
+    .classic-card-outer {
+      background: linear-gradient(155deg, #0f2147 0%, #091633 50%, #060d1f 100%);
+      border: 1.5px solid rgba(212, 175, 55, 0.52);
+      box-shadow:
+        0 28px 65px -15px rgba(2, 5, 14, 0.9),
+        0 0 35px rgba(212, 175, 55, 0.08),
+        inset 0 1px 0 0 rgba(251, 245, 220, 0.25);
+    }
+
+    .classic-card-inner {
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      background: radial-gradient(circle at top center, rgba(212, 175, 55, 0.05) 0%, transparent 65%);
+      box-shadow: inset 0 0 32px rgba(4, 10, 24, 0.65);
+    }
+
+    .stage-transition {
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @media print {
+      body {
+        background: #060d1f !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      #confetti-canvas {
+        display: none !important;
+      }
+      main {
+        padding: 0 !important;
+        min-height: 100vh !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+      }
+      #recognition-card {
+        box-shadow: none !important;
+        max-width: 680px !important;
+        width: 100% !important;
+      }
+      #card-cover {
+        display: none !important;
+      }
+      #card-reveal {
+        display: flex !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen text-slate-100 font-sans antialiased selection:bg-gold-400 selection:text-navy-950 flex flex-col justify-between overflow-x-hidden relative">
+  <!-- Celebratory Confetti Canvas Overlay -->
+  <canvas id="confetti-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-50"></canvas>
+
+  <!-- Ambient Luxury Radial Lighting -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
+    <div class="absolute -top-36 left-1/2 -translate-x-1/2 w-[38rem] h-[24rem] rounded-full bg-gold-400/[0.06] blur-3xl"></div>
+    <div class="absolute bottom-0 right-1/4 w-[28rem] h-[28rem] rounded-full bg-navy-700/25 blur-3xl"></div>
+  </div>
+
+  <!-- MAIN STAGE: CENTERED CLASSIC RECOGNITION CARD -->
+  <main class="relative z-10 flex-1 flex flex-col items-center justify-center px-4 py-8 sm:py-12">
+    <div class="w-full max-w-4xl flex items-center justify-center">
+      <!-- THE CLASSIC LUXURY CARD -->
+      <section id="recognition-card" class="w-full max-w-2xl rounded-3xl classic-card-outer p-3 sm:p-4 transition-all duration-500">
+        <div class="classic-card-inner rounded-2xl px-6 py-8 sm:px-12 sm:py-11 flex flex-col items-center text-center relative overflow-hidden">
+
+          <!-- Fine Ornamental Corner Filigree -->
+          <div class="absolute top-3.5 left-3.5 w-7 h-7 border-t border-l border-gold-400/55 rounded-tl-md pointer-events-none"></div>
+          <div class="absolute top-3.5 right-3.5 w-7 h-7 border-t border-r border-gold-400/55 rounded-tr-md pointer-events-none"></div>
+          <div class="absolute bottom-3.5 left-3.5 w-7 h-7 border-b border-l border-gold-400/55 rounded-bl-md pointer-events-none"></div>
+          <div class="absolute bottom-3.5 right-3.5 w-7 h-7 border-b border-r border-gold-400/55 rounded-br-md pointer-events-none"></div>
+
+          <!-- OFFICIAL NAPEIA LOGO -->
+          <div class="flex flex-col items-center mb-7 sm:mb-8">
+            <div class="p-[1.5px] rounded-2xl bg-gradient-to-br from-gold-300/70 via-gold-400/30 to-gold-500/70 shadow-lg">
+              <svg class="w-12 h-12 sm:w-14 sm:h-14 rounded-[14px] block" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Símbolo Oficial Napeia">
+                <defs>
+                  <linearGradient id="napeiaCardGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+                    <stop offset="0%" stop-color="#15171a"></stop>
+                    <stop offset="55%" stop-color="#131d36"></stop>
+                    <stop offset="100%" stop-color="#152b63"></stop>
+                  </linearGradient>
+                </defs>
+                <rect width="100" height="100" rx="22" fill="url(#napeiaCardGrad)"></rect>
+                <path d="M21 80V44C21 39 24.5 36.5 29 38.5C33.5 40.5 36.5 45.5 39 51V80H21Z" fill="#FFFFFF"></path>
+                <path d="M21 40.5C21 29.5 28.5 23.5 36.5 24.5C43.5 25.3 48.5 30.8 53.5 39.5L63.5 57V27.5L80 21V62.5C80 73.5 72.5 79.5 64.5 78.5C57.5 77.7 52.5 72.2 47.5 63.5L37.5 45.5C33.5 38.5 27.5 35.5 22.8 38.2C21.8 38.8 21.2 39.6 21 40.5Z" fill="#FFFFFF"></path>
+              </svg>
+            </div>
+          </div>
+
+          <!-- STAGE 1: CLOSED COVER -->
+          <div id="card-cover" class="w-full flex flex-col items-center stage-transition">
+            <p class="font-serif italic text-base sm:text-lg tracking-wide text-gold-200/90 mb-2">
+              Uma mensagem da Direção para
+            </p>
+
+            <!-- Collaborator Name in Large Metallic Gold Script -->
+            <h1 id="cover-name" class="font-script text-6xl sm:text-7xl md:text-8xl text-gold-metallic leading-tight py-2 px-3 select-none animate-float">Daniela</h1>
+
+            <!-- Classic Ornamental Divider -->
+            <div class="flex items-center justify-center gap-3 w-full max-w-xs my-6 sm:my-7" aria-hidden="true">
+              <span class="h-px flex-1 bg-gradient-to-r from-transparent via-gold-400/60 to-gold-400"></span>
+              <svg class="w-4 h-4 text-gold-400 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"></path>
+              </svg>
+              <span class="h-px flex-1 bg-gradient-to-l from-transparent via-gold-400/60 to-gold-400"></span>
+            </div>
+
+            <!-- Pulsing Golden Button -->
+            <button id="btn-open-surprise" type="button" class="mt-1 mb-3 inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-gold-metallic text-navy-950 font-bold text-sm sm:text-base tracking-wide shadow-xl animate-pulse-gold hover:brightness-105 active:scale-95 transition cursor-pointer">
+              <svg class="w-5 h-5 text-navy-950" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"></path>
+              </svg>
+              <span>Abrir sua surpresa</span>
+            </button>
+          </div>
+
+          <!-- STAGE 2: OPEN REVEAL -->
+          <div id="card-reveal" class="hidden opacity-0 translate-y-4 w-full flex-col items-center stage-transition">
+            <!-- Recipient Name Header -->
+            <h2 id="reveal-name" class="font-script text-5xl sm:text-6xl text-gold-metallic leading-tight mb-3">Daniela</h2>
+
+            <!-- Classic Ornamental Divider -->
+            <div class="flex items-center justify-center gap-2.5 w-40 mb-6" aria-hidden="true">
+              <span class="h-px flex-1 bg-gradient-to-r from-transparent to-gold-400/70"></span>
+              <span class="w-1.5 h-1.5 rotate-45 bg-gold-400"></span>
+              <span class="h-px flex-1 bg-gradient-to-l from-transparent to-gold-400/70"></span>
+            </div>
+
+            <!-- Personalized Appreciation Message -->
+            <p id="reveal-message" class="text-base sm:text-[17px] leading-[1.85] text-slate-100/95 font-normal max-w-xl mb-8 text-center px-1">Daniela, seu nível de competência e seu olhar perfeccionista elevam o padrão de qualidade de tudo o que entregamos. A sua atenção aos detalhes nos dá a segurança de que o trabalho será impecável. Como reconhecimento por tanta excelência e cuidado, a Direção preparou um bônus especial para você. Obrigado por fazer a diferença todos os dias!</p>
+
+            <!-- Prominent Golden Highlight Badge for Bonus Delivery Method -->
+            <div class="w-full max-w-lg rounded-2xl p-[1.5px] bg-gradient-to-r from-gold-600 via-gold-200 to-gold-500 shadow-[0_10px_30px_-5px_rgba(212,175,55,0.32)] mb-2">
+              <div class="rounded-2xl bg-navy-950/90 px-5 py-4 flex items-center justify-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-gold-400/20 border border-gold-400/50 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4 text-gold-300" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+                  </svg>
+                </span>
+                <span id="reveal-badge" class="text-xs sm:text-sm font-semibold tracking-wide text-gold-200 text-left sm:text-center">Disponível no Cartão Flew</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD FOOTER -->
+          <footer class="mt-8 pt-5 border-t border-gold-400/20 w-full">
+            <p class="font-serif text-xs tracking-[0.24em] uppercase text-gold-300/80 font-medium">
+              Napeia Consultoria e Projetos
+            </p>
+          </footer>
+
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      let isRevealed = false;
+
+      const cardCover = document.getElementById('card-cover');
+      const cardReveal = document.getElementById('card-reveal');
+      const btnOpenSurprise = document.getElementById('btn-open-surprise');
+
+      function revealCard() {
+        if (isRevealed) return;
+        isRevealed = true;
+
+        cardCover.classList.add('opacity-0', '-translate-y-4');
+
+        setTimeout(function () {
+          cardCover.classList.add('hidden');
+          cardReveal.classList.remove('hidden');
+          cardReveal.classList.add('flex');
+
+          requestAnimationFrame(function () {
+            cardReveal.classList.remove('opacity-0', 'translate-y-4');
+          });
+
+          triggerGoldenConfetti();
+        }, 320);
+      }
+
+      const canvas = document.getElementById('confetti-canvas');
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+      let confettiAnimId = null;
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+
+      const GOLD_PALETTE = [
+        '#D4AF37',
+        '#F3E5AB',
+        '#FCF6BA',
+        '#BF953F',
+        '#E8CF78',
+        '#AA771C',
+        '#FFF8DC'
+      ];
+
+      function triggerGoldenConfetti() {
+        resizeCanvas();
+        const originX = canvas.width / 2;
+        const originY = canvas.height * 0.48;
+        const count = 135;
+
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = 5 + Math.random() * 11;
+          particles.push({
+            x: originX,
+            y: originY,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 4.5,
+            size: 5 + Math.random() * 6,
+            color: GOLD_PALETTE[Math.floor(Math.random() * GOLD_PALETTE.length)],
+            rotation: Math.random() * 360,
+            rotationSpeed: (Math.random() - 0.5) * 12,
+            tilt: Math.random() * Math.PI,
+            tiltSpeed: 0.06 + Math.random() * 0.08,
+            gravity: 0.22 + Math.random() * 0.1,
+            drag: 0.97,
+            alpha: 1,
+            shape: Math.random() > 0.35 ? 'rect' : 'sparkle'
+          });
+        }
+
+        if (!confettiAnimId) {
+          animateConfetti();
+        }
+      }
+
+      function animateConfetti() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.vx *= p.drag;
+          p.vy = p.vy * p.drag + p.gravity;
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rotation += p.rotationSpeed;
+          p.tilt += p.tiltSpeed;
+
+          if (p.y > canvas.height * 0.78) {
+            p.alpha -= 0.025;
+          }
+
+          if (p.alpha <= 0 || p.y > canvas.height + 30) {
+            particles.splice(i, 1);
+            continue;
+          }
+
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, p.alpha);
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rotation * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+
+          if (p.shape === 'rect') {
+            const wobbleWidth = p.size * Math.cos(p.tilt);
+            ctx.fillRect(-wobbleWidth / 2, -p.size / 2, wobbleWidth, p.size * 0.65);
+          } else {
+            ctx.beginPath();
+            ctx.moveTo(0, -p.size * 0.7);
+            ctx.lineTo(p.size * 0.25, 0);
+            ctx.lineTo(0, p.size * 0.7);
+            ctx.lineTo(-p.size * 0.25, 0);
+            ctx.closePath();
+            ctx.fill();
+          }
+
+          ctx.restore();
+        }
+
+        if (particles.length > 0) {
+          confettiAnimId = requestAnimationFrame(animateConfetti);
+        } else {
+          confettiAnimId = null;
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+      }
+
+      if (btnOpenSurprise) {
+        btnOpenSurprise.addEventListener('click', revealCard);
+      }
+
+      window.addEventListener('load', resizeCanvas);
+    })();
+  </script>
+</body>
+</html>
